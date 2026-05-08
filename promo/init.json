@@ -1,0 +1,17 @@
+{
+	"promo": [{
+		"title": "Promo Title",
+		"description": "Promo Description",
+		"cta": "Join Now!",
+	}],
+
+	"language_default": "en",
+	"language_set": [{
+		"en": "en",
+		"vn": "vn",
+		"th": "th",
+		"id": "id",
+	}],
+	
+
+}
